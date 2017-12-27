@@ -13,6 +13,7 @@
     * Exterior Doors if nobody is at home
 * Hue bulbs (Verified+Present Guests allowed for some lights)
 * Pool Table (Present Guests allowed)
+* Sonos Speaker (Present Guests allowed)
 * Heating Unit (Present Guests allowed read only)
 * Burglar Alarm
 * Door Bell Alerts
