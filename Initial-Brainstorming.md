@@ -16,7 +16,7 @@
 * Sonos Speaker (Present Guests allowed)
 * Heating Unit (Present Guests allowed read only)
 * Burglar Alarm
-* Door Bell Alerts
+* Door Bell Alerts (Present Guests allowed)
 * Outdoor Weather (Guests allowed)
 * Earthquakes (Guests allowed)
 * Internet Speed (Verified+Present Guests allowed)
