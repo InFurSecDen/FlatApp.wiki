@@ -50,3 +50,5 @@
     * Powershop
     * Netflix
     * Wi-Fi?
+* Residents can list, view, verify and ban all users
+    * List can also filter by "resident", "verified" or "physically present" flags
