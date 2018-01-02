@@ -26,7 +26,9 @@
 * Rubbish day reminders
 * PO Box notifications
 * IOU (Guests can receive, Verified Guests can send and receive, Residents can override other guests)
+    * Get other people's bank account deets?
 * Flat Bills
+    * Get account for flat bills?
 * Shopping List
 * Powershop
 
