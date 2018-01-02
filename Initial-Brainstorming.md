@@ -31,6 +31,8 @@
 * Powershop
 
 ## Guests/Events
+* Who's currently home (Residents and Verified + Present Guests only) 
+    * _(similar to "Residents can list, view, verify and ban all users" feature?)_
 * Events (Verified Guests can see all events without invite)
     * RSVP
     * How far away (location tracking) (Residents can see everyone, Verified Guests can see destination)
