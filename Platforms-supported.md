@@ -1,7 +1,7 @@
 # Phase One
 
 * iOS (11+) - iPhone only
-* Android (7.1+)
+* Android (6.0+)
 
 # Phase Two
 
