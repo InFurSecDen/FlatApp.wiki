@@ -8,6 +8,8 @@
 ## Devices/IoT Control (Residents only unless otherwise stated)
 
 * Garage Door
+* Carport "distance to wall" indicator
+* OCR plate reader -> Who's car is in which carport?
 * Door Opening Alerts
     * Bedrooms if owner isn't at home
     * Exterior Doors if nobody is at home
